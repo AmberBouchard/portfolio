@@ -9,6 +9,11 @@
 # Tiles appear in the order listed here.
 # ------------------------------------------------------------------
 
+- title: "Landscape Metrics, Poultry Operations, & Water Quality"
+  subtitle: "Quarto Interactive Map"
+  image: images/PoultryMapTile.png
+  path: https://01a23caf-c657-9295-5991-688174d986e5.share.connect.posit.cloud/
+
 - title: "FFAR Soil Health Portfolio"
   subtitle: "Shiny Web App"
   image: images/FFARscreenshot.png

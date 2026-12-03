@@ -15,7 +15,7 @@ main:has(.hero) {
 
 .hero {
   text-align: center;
-  padding: 1.5rem 1rem 2rem;
+  padding: 2rem 1rem 2rem;
 }
 
 .hero h1 {
@@ -80,11 +80,13 @@ main:has(.hero) {
   text-transform: uppercase;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
   text-align: center;
+  margin: 0;
 }
 
 .tile-label {
-  margin-top: 0.4rem;
   padding: 0.15rem 0.7rem;
+  position: absolute;
+  bottom: 1rem;
   color: rgba(255, 255, 255, 0.9);
   font-size: 0.8rem;
   letter-spacing: 0.12em;
